@@ -1,0 +1,28 @@
+const whatsappNumber = "254116972691";
+
+// Product ordering
+function orderProduct(productName) {
+    const message = "Hello LOFEH! I want to order " + productName +
+        ". Please send me the available designs and prices.";
+
+    const link = "https://wa.me/" + whatsappNumber +
+        "?text=" + encodeURIComponent(message);
+
+    window.open(link, "_blank");
+}
+
+// General enquiries
+function contactUs(event) {
+    if (event) {
+        event.preventDefault();
+    }
+
+    const message = "Hello LOFEH! I would like to know more about your products.";
+
+    const link = "https://wa.me/" + whatsappNumber +
+        "?text=" + encodeURIComponent(message);
+
+    window.open(link, "_blank");
+}
+
+console.log("Welcome to LOFEH Online Shop!");
